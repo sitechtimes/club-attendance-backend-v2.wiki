@@ -5,7 +5,7 @@ Routes allow for the frontend to send data to the back and complete specific tas
 router.get("/oauth2", oauth2);
 ```
 
-^ This route has a get header, the endpoint is /oauth2, and runs the function 'oauth2'
+^ This route has a get header, the endpoint is /oauth2, and runs the middleware 'oauth2'
 
 All routes can be found [here](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/routes/index.ts)
 
