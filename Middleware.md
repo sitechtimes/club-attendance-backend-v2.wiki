@@ -19,3 +19,46 @@ If the current middleware function does not end the request-response cycle, it m
 
 
 ## UpdateQRCode
+
+
+## [Images](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/user/uploadImage.ts)
+Used to upload image files. To test with postman requests must be sent as FormData
+
+### Upload Image
+```
+POST /uploadImage
+```
+
+Example: 
+
+(need image)
+
+once the image is upload, it can found within the 'Club Image' of the ClubAttendance google drive where an admin will need to approve of the photo.
+
+### Get Unapproved Images
+```
+GET /getUnapprovedImages
+```
+
+This retrieves all unapproved images and returns as an array. This only requires the uuid which will be check with to ensure that the user is an admin and has the required authorities to approve images 
+
+Examples: 
+
+Request:
+```
+{
+    "uuid": "113383945040353412348"
+}
+``` 
+
+Response: 
+```
+{
+        "webViewLink": "https://drive.google.com/file/d/1IwqcaxjDX1SDN1jZm7dlj7WM-nHsGII1/view?usp=drivesdk",
+        "id": "1IwqcaxjDX1SDN1jZm7dlj7WM-nHsGII1",
+        "name": "Art club"
+    },
+```
+
+The response returns the 'id' of the image, the 'name' of the image, and the 'webViewLink'. This link can be used to display the image on the frontend. 
+
