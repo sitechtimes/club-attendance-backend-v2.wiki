@@ -16,6 +16,7 @@ If the current middleware function does not end the request-response cycle, it m
 ## [Attendance](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/club/attendance.ts)
 This is a collection of functions that are used to update club attendance
 
+### Update Attendance 
 ```
 POST /updateAttendance
 ```
