@@ -11,9 +11,9 @@ If the current middleware function does not end the request-response cycle, it m
 
 ## Content 
 - [Images](#images)
-  - [Upload Images](###UploadImage)
+  - [Upload Images]
 - [Attendance](#attendance)
-  - [Update Attendance](#UpdateAttendance)
+  - [Update Attendance]
 
 
 ## [Attendance](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/club/attendance.ts)
