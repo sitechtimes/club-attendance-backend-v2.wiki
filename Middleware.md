@@ -14,7 +14,7 @@ If the current middleware function does not end the request-response cycle, it m
   - [Upload Images]
 - [Attendance](#attendance)
   - [Update Attendance]
-- [Club Data](#club_data)
+- [Club Data](#club_Data)
 
 ## [Images](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/user/uploadImage.ts)
 Used to upload image files. To test with postman requests must be sent as FormData
