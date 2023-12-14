@@ -11,6 +11,48 @@ If the current middleware function does not end the request-response cycle, it m
 
 ## Content 
 - [Images](#images)
+- [Attendance](#attendance)
+
+## [Attendance](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/club/attendance.ts)
+This is a collection of functions that are used to update club attendance
+
+```
+POST /updateAttendance
+```
+Collects data about the user to update their club attendance for the day.
+
+Update Attendance
+PATCH /updateAttendance
+Request Body Format
+```
+interface attendanceData {
+  club_name: string;
+  uuid: string;
+  first_name: string;
+  last_name: string;
+  email: string;
+  position: string;
+  grade: number;
+  off_class: string;
+  num_attendance: number;
+}
+```
+Sample Request
+```
+{
+  "club_name": "3D Printing Club",
+  "uuid": "116007774216187700433",
+  "first_name": "First_name",
+  "last_name": "Last_name",
+  "email": "test123@gmail.com",
+  "position": "admin",
+  "grade": 12,
+  "off_class": "12g",
+  "num_attendance": 2
+}
+```
+Make sure the UUID is a valid UID string from the User Attendance Sheet
+
 
 ## [Images](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/user/uploadImage.ts)
 Used to upload image files. To test with postman requests must be sent as FormData
