@@ -11,7 +11,7 @@ If the current middleware function does not end the request-response cycle, it m
 
 ## Content 
 - [Images](#images)
- - [Upload Images](#UploadImage)
+  - [Upload Images]($UploadImage)
 - [Attendance](#attendance)
   - [Update Attendance](#UpdateAttendance)
 
