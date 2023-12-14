@@ -14,49 +14,7 @@ If the current middleware function does not end the request-response cycle, it m
   - [Upload Images]
 - [Attendance](#attendance)
   - [Update Attendance]
-
-
-## [Attendance](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/club/attendance.ts)
-This is a collection of functions that are used to update club attendance
-
-### Update Attendance 
-```
-POST /updateAttendance
-```
-Collects data about the user to update their club attendance for the day.
-
-Update Attendance
-PATCH /updateAttendance
-Request Body Format
-```
-interface attendanceData {
-  club_name: string;
-  uuid: string;
-  first_name: string;
-  last_name: string;
-  email: string;
-  position: string;
-  grade: number;
-  off_class: string;
-  num_attendance: number;
-}
-```
-Sample Request
-```
-{
-  "club_name": "3D Printing Club",
-  "uuid": "116007774216187700433",
-  "first_name": "First_name",
-  "last_name": "Last_name",
-  "email": "test123@gmail.com",
-  "position": "admin",
-  "grade": 12,
-  "off_class": "12g",
-  "num_attendance": 2
-}
-```
-Make sure the UUID is a valid UID string from the User Attendance Sheet
-
+- Club Data
 
 ## [Images](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/user/uploadImage.ts)
 Used to upload image files. To test with postman requests must be sent as FormData
@@ -99,3 +57,75 @@ Response:
 
 The response returns the 'id' of the image, the 'name' of the image, and the 'webViewLink'. This link can be used to display the image on the frontend. 
 
+## [Attendance](https://github.com/sitechtimes/club-attendance-backend-v2/blob/b0e15fc6b8d79abc1f2856e8ac43b775edce6e15/src/middleware/club/attendance.ts)
+This is a collection of functions that are used to update club attendance
+
+### Update Attendance 
+```
+POST /updateAttendance
+```
+Collects data about the user to update their club attendance for the day.
+
+Update Attendance
+PATCH /updateAttendance
+Request Body Format
+```
+interface attendanceData {
+  club_name: string;
+  uuid: string;
+  first_name: string;
+  last_name: string;
+  email: string;
+  position: string;
+  grade: number;
+  off_class: string;
+  num_attendance: number;
+}
+```
+Sample Request
+```
+{
+  "club_name": "3D Printing Club",
+  "uuid": "116007774216187700433",
+  "first_name": "First_name",
+  "last_name": "Last_name",
+  "email": "test123@gmail.com",
+  "position": "admin",
+  "grade": 12,
+  "off_class": "12g",
+  "num_attendance": 2
+}
+```
+Make sure the UUID is a valid UID string from the User Attendance Sheet
+
+## Club Data 
+This a collection of functions that are used to retrieve and change existing club data. All (uhhh somethign else idk) 
+
+### Get Club Data 
+
+``` 
+GET /getClubData/:clubName/:year
+```
+
+This route requires 2 parameters. One value for 'clubName' and one value for 'year'. 
+
+Sample fetch request: 
+
+```
+http://localhost:3000/3D Printing Club/2023-2024
+```
+
+Below is the format of the response: 
+```
+export interface clubData {
+  clubName: string;
+  clubAdivsor: string;
+  clubPresident: string;
+  frequency: string;
+  day: string;
+  room: string;
+  advisorEmail: string;
+  presidentEmail: string;
+  nextMeeting: string;
+}
+```
