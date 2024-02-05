@@ -23,10 +23,9 @@ Make sure you have typescript installed.
 npm install typescript --save-dev
 ```
 
-Make sure their is a 'Build Folder' within the working directory, if not compile the project with 'tsc'
+Compile the files into JS 
 ```
 npx tsc -w 
-tsc -w 
 ```
 
 Run the project 
@@ -34,7 +33,7 @@ Run the project
 npm run dev 
 ```
 
-There are env files and keys that are required for the project to run properly.
+.env files and keys.json files are needed to run the project. Make sure to create these two files, the contents of the file can be found in the google doc
 
 # Dependencies
 - "body-parser": "^1.20.2"
