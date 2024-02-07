@@ -6,9 +6,10 @@ All routes can be found [here](https://github.com/sitechtimes/club-attendance-ba
 Each request from the frontend must match the HTTP Method and must provide the request body (request body will change depending on the route and will be provided for each route below)
 More in-depth explanation of HTTP Method can be found [Here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
-These are all the routes their HTTP Method and the request body for the route to function properly: 
--------------------------------- 
+Below is a sample route, and every other possible route with the HTTP Method, route name, and the required request body that needs to be fulfilled.
+
 Sample Route
+-------------------------------- 
 ``` 
 [HTTP Method] "/routeName"
 
