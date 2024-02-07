@@ -58,6 +58,7 @@ Club Data Routes
 GET /getClubData/:clubName/:year
 ```
 Replace the params (:clubName and :year) with the club name and the year 
+
 Sample Request Route
 ```
 GET /getClubData/3D Printing Club/2024-2025
