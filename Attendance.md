@@ -49,7 +49,32 @@ After the user logins using googles oAuth we receive a verified token and set th
   ClubData: JSON.parse(userRow?.get("Club Data")),      
 }
 ```
+-------------------------------- 
 
+Club Data Routes 
+-------------------------------- 
+**getClubData**
+```
+GET /getClubData/:clubName/:year
+```
+Replace the params (:clubName and :year) with the club name and the year 
+Sample Request Route
+```
+GET /getClubData/3D Printing Club/2024-2025
+```
+Retrieves the club data of the specified club in the clubName param and the year of that club. The route will search through the metadata sheet of the spceified year and return data of the club as below:
+```
+{
+  clubName: club["Club Name"],
+  clubAdivsor: club["Club Advisor"],
+  clubAdvisorEmail: club["Advisor Email"],
+  clubPresident: club["Club President"],
+  clubPresidentEmail: club["President Email"],
+  nextMeeting: club["Next Meeting"],
+  room: club["Room"],
+};
+```
+If the club is not found the route will return the response of Status 404 and "Club not found!"
 -------------------------------- 
 
 ## [Scripts](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts)
