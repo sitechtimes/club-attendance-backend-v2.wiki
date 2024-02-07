@@ -7,8 +7,8 @@ Each request from the frontend must match the HTTP Method and must provide the r
 More in-depth explanation of HTTP Method can be found [Here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods)
 
 These are all the routes their HTTP Method and the request body for the route to function properly: 
-Sample Route
 -------------------------------- 
+Sample Route
 ``` 
 [HTTP Method] "/routeName"
 
