@@ -76,6 +76,7 @@ Retrieves the club data of the specified club in the clubName param and the year
 ```
 If the club is not found the route will return the response of Status 404 and "Club not found!"
 -------------------------------- 
+-------------------------------- 
 
 ## [Scripts](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts)
 The Scripts can be found [here](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts). This script is used to create the club folders and all the sheets and folders that are needed to run the project.
