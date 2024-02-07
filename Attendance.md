@@ -24,7 +24,13 @@ req.body
 
 Auth Routes
 -------------------------------- 
-**OAuth2 Route** using googles oAuth we receive a verified token and set the oAuth2 client with that token. We receive the users data from google, if the user is a new user we add it to the main user sheet, then we create a cookie called "user_data" that contains the info below: 
+**OAuth2 Route** 
+```
+GET /oauth2
+
+No req.body needed 
+```
+Using googles oAuth we receive a verified token and set the oAuth2 client with that token. We receive the users data from google, if the user is a new user we add it to the main user sheet, then we create a cookie called "user_data" that contains the info below: 
 ```
 {
   uid: uid,
@@ -38,11 +44,6 @@ Auth Routes
   isAuthenicated: true,
   ClubData: JSON.parse(userRow?.get("Club Data")),      
 }
-```
-```
-GET /oauth2
-
-No req.body needed 
 ```
 -------------------------------- 
 
