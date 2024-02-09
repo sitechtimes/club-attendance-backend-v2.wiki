@@ -110,6 +110,7 @@ The response will be an array of objects containing the info of the member as sh
 ]
 ```
 If their are no members in the club this route will return an empty array
+
 -------------------------------- 
 
 **getClubMeta**
