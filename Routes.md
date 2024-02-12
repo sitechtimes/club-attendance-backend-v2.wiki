@@ -1,3 +1,7 @@
+#Table Of Contents
+- Auth
+- Club Data
+
 ## [Route](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/routes/index.ts)
 Routes are used to allow for the frontend to communicate with the backend 
 
