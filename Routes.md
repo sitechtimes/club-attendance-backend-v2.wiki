@@ -12,7 +12,7 @@ More in-depth explanation of HTTP Method can be found [here](https://developer.m
 
 Below is a sample route, and every other possible route with the HTTP Method, route name, the required request body that needs to be fulfilled if needed, and an explanation of what the route does.
 
-Sample Route
+## Sample Route
 ***
 ``` 
 [HTTP Method] "/routeName"
