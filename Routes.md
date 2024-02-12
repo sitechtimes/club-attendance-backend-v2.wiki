@@ -27,13 +27,13 @@ req.body
 ***
 
 Auth Routes
--------------------------------- 
+-
 **OAuth2 Route** 
 ```
 GET /oauth2
 ```
 Redirects the user to google login, using a link that is generated using the oAuth2client.generateAuthUrl()
-
+-
 **oAuth2callback**
 ```
 GET /oauth2callback
@@ -53,7 +53,7 @@ After the user logins using googles oAuth we receive a verified token and set th
   ClubData: object,      
 }
 ```
--------------------------------- 
+***
 
 Club Data Routes 
 -------------------------------- 
