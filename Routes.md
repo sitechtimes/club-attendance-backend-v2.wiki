@@ -34,8 +34,6 @@ GET /oauth2
 ```
 Redirects the user to google login, using a link that is generated using the oAuth2client.generateAuthUrl()
 
----
-
 **oAuth2callback**
 
 ```
