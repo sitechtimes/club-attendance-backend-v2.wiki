@@ -82,7 +82,7 @@ Retrieves the club data of the specified club in the clubName param and the year
 ```
 If the club is not found the route will return the response of Status 404 and "Club not found!"
 
-***
+___
 
 
 **getClubMembers**
