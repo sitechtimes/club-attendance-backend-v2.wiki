@@ -28,13 +28,13 @@ req.body
 
 Auth Routes
 -
-**OAuth2 Route** 
+### **OAuth2 Route** 
 ```
 GET /oauth2
 ```
 Redirects the user to google login, using a link that is generated using the oAuth2client.generateAuthUrl()
 
-**oAuth2callback**
+### **oAuth2callback**
 
 ```
 GET /oauth2callback
@@ -57,8 +57,8 @@ After the user logins using googles oAuth we receive a verified token and set th
 ***
 
 Club Data Routes 
--------------------------------- 
-**getClubData**
+---
+### **getClubData**
 ```
 GET /getClubData/:clubName/:year
 ```
@@ -82,7 +82,7 @@ Retrieves the club data of the specified club in the clubName param and the year
 ```
 If the club is not found the route will return the response of Status 404 and "Club not found!"
 
-**getClubMembers**
+### **getClubMembers**
 ```
 GET /getClubMembers/:clubName/:year/:uuid
 ```
@@ -115,7 +115,7 @@ The response will be an array of objects containing the info of the member as sh
 ```
 If their are no members in the club this route will return an empty array
 
-**getClubMeta**
+### **getClubMeta**
 ```
 GET /getAllClubMeta/:uuid/:year
 ```
