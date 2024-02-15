@@ -157,6 +157,7 @@ Will provide an array of objects containing the information the meta data of the
 --- 
 
 ### **Update Attendance**
+---
 ```
 PATCH /updateAttendance
 ```
@@ -171,6 +172,38 @@ req.body
 This route will create a new attendance sheet for the specified club of specified year if a sheet for that day doesn't already exist, it will take a uuid to check and verify that the user actually exists. If the user doesn't exist the message "User not found!" will be returned. Else it will either add the user as a new member or update their existing attendance. 
 
 ---
+
+### **Add/Delete club Meeting**
+---
+**Add Club Meeting**
+```
+POST /addClubMeeting
+```
+req.body
+```
+{
+    "year": string,
+    "clubName": string,
+    "nextMeeting": string,
+    "uuid": string
+}
+```
+**Delete Club Meeting**
+```
+POST /deleteClubMeeting
+```
+req.body
+```
+{
+    "year": string,
+    "clubName": string,
+    "uuid": string
+}
+```
+
+### **Club Image**
+---
+
 
 ## [Scripts](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts)
 The Scripts can be found [here](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts). This script is used to create the club folders and all the sheets and folders that are needed to run the project.
