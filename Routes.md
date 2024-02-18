@@ -1,4 +1,4 @@
-````markdown
+
 # Table Of Contents
 - [Auth](#auth)
 - [Club Data](#club-data)
@@ -90,4 +90,3 @@ Show attendance photo.
 
 ## [Scripts](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts)
 The Scripts can be found [here](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts). This script is used to create the club folders and all the sheets and folders that are needed to run the project.
-````
