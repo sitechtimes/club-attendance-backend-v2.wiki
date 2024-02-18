@@ -3,7 +3,9 @@
 - [Route](#route)
     - [Sample Route](#sample-route)
 - [Auth](#Auth-Routes)
-- [Club Data](#club-data)
+- [Club Data](#club-data-Routes)
+- [Update Attendance](#Update-Attendance)
+- [Add/Delete Club Meeting](#Add/Delete-club-Meeting)
 - [Scripts](#scripts)
 
 ## [Route](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/routes/index.ts)
