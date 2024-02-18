@@ -6,6 +6,9 @@
     - [Club Data](#club-data-Routes)
     - [Update Attendance](#update-attendance)
     - [Add/Delete Club Meeting](#adddelete-club-Meeting)
+    - [Club Image](#club-image)
+    - [Admin](#admin-routes)
+    - [Admin+ClubPresident](#adminclubpresident
 - [Scripts](#scripts)
 
 ## [Route](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/routes/index.ts)
@@ -167,6 +170,8 @@ Delete a club meeting for the specified club and year.
 ---
 
 ### Club Image
+All Club Image routes require Multer make sure that it is configured correctly and that the corresponding key-value matches the one that is set for Multer to use to process image. Multer is currently configured to use the key-value 'image' for any image files that are to be uploaded.
+
 - #### Show Attendance Photos
 ```
 GET /showAttendancePhotos
@@ -178,7 +183,7 @@ Uses ClubName and Year to retrieve the attendance photo (more like profile photo
 ```
 POST /uploadImage
 ``` 
-Send the data as a 'form-data' and the key-value should be 'image'
+Allows club presidents to upload image which are then created as a file in the 'Club Image' folder and will need to be approved before the image can be used. Send the data as a 'form-data' and the key-value should be 'image'
 
 Request (Sample in JS)
 ```
@@ -192,6 +197,84 @@ formdata.append("image", fileInput.files[0], "postman-cloud:///1eeb484d-d8b2-42f
 Disclaimer: for formdata.append("image", fileInput.files[0], "postman-cloud:///1eeb484d-d8b2-42f0-94cb-215435d89a81"); 'fileInput.files[0]' may not be necessary, this is postman code, so just the key-value and the image file may be all that is needed
 
 ---
+
+### Admin Routes
+- #### Approve Image
+``` 
+PATCH /approveImage
+```
+Approves the selected image and moves the image from the 'Club Image' folder to the designated clubs folder. Send the image, uuid, clubName, year as shown below:
+```
+var formdata = new FormData();
+formdata.append("image", fileInput.files[0], "/C:/Users/aiden.pang/Downloads/3d+rapid+prototyping.jpeg");
+formdata.append("uuid", "113383945040353412348");
+formdata.append("year", "2023-2024");
+formdata.append("clubName", "Art club");
+```
+
+- #### Get Unapproved Images
+```
+GET /getUnapprovedImages/:uuid
+```
+Retrieves all images from the 'Club Image' folder, which are all the unapproved images and returns an array. 
+Replace 'uuid' with the ID of a user with admin level priveleges.
+Response (Sample)
+```
+[
+    {
+        "link": "https://drive.google.com/uc?export=view&id=12UHPJlCPLfV4NTPsQPXSqtk8gyllHV_I",
+        "src": "https://drive.google.com/file/d/12UHPJlCPLfV4NTPsQPXSqtk8gyllHV_I",
+        "fileId": "12UHPJlCPLfV4NTPsQPXSqtk8gyllHV_I",
+        "downloadUrl": "https://drive.google.com/uc?id=12UHPJlCPLfV4NTPsQPXSqtk8gyllHV_I&export=download"
+    },
+ ...
+]
+```
+Currently this the links don't seem to work, this route may be changed to use google sheet to store the image files instead. 
+
+- #### Add Club 
+```
+POST /addClub
+```
+Allows for admin to create a new club
+
+Request body (Sample) 
+```
+{
+    "year": "2024-2025",
+    "clubName": "klajsdfl; Club",
+    "clubAdvisor": "bean",
+    "advisorEmail": "bean@gmail.com",
+    "clubPresident": "bean",
+    "presidentEmail": "bean@gmail.com",
+    "room": "01978-234",
+    "uuid": "113383945040353412348"
+}
+```
+
+- #### Delete Club 
+```
+DELETE /deleteClub
+```
+Request body (Sample) 
+```
+{
+    "clubName": "klajsdfl; Club",
+    "year": "2024-2025",
+    "uuid": "113383945040353412348"
+}
+```
+Removes club that matches the 'clubName' of within the folder of the specified 'year'
+
+- #### Update QR Code
+```
+PATCH /updateQRCode
+```
+Creates a new QR code for the specifed club and year, removes the old ones and replace with new QR code, also updates the meta data to reflect the change QR code id 
+
+this route is iffy don't use, needs to be fixed
+
+### Admin + Club President
 
 ## [Scripts](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts)
 The Scripts can be found [here](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts). This script is used to create the club folders and all the sheets and folders that are needed to run the project.
