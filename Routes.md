@@ -64,13 +64,14 @@ GET /getAllClubMeta/:uuid/:year
 ```
 Provide uuid and year in the request link. Will provide an array of objects containing the information the meta data of the club.
 
-#### Update Attendance
+### Update Attendance
 ```markdown
 PATCH /updateAttendance
 ```
 Update attendance for the specified club and year.
 
-#### Add/Delete club Meeting
+
+### Add/Delete club Meeting
 - **Add Club Meeting**
 ```markdown
 POST /addClubMeeting
