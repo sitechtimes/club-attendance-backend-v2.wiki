@@ -70,6 +70,14 @@ Provide uuid and year in the request link. Will provide an array of objects cont
 ```markdown
 PATCH /updateAttendance
 ```
+Request Body (Sample)
+```
+{
+    "year": "2024-2025",
+    "clubName": "3D Printing Club",
+    "uuid": "117630357841785777342"
+}
+```
 Update attendance for the specified club and year.
 
 ---
@@ -79,11 +87,28 @@ Update attendance for the specified club and year.
 ```markdown
 POST /addClubMeeting
 ```
+Request Body (Sample)
+```
+{
+    "year": "2024-2025",
+    "clubName": "3D Printing Club",
+    "nextMeeting": "1/2000/2025",
+    "uuid": "113380945040354412648"
+}
+```
 Add a club meeting for the specified club and year.
 
 - **Delete Club Meeting**
 ```markdown
 POST /deleteClubMeeting
+```
+Request Body (Sample)
+```
+{
+    "year": "2024-2025",
+    "clubName": "3D Printing Club",
+    "uuid": "113380945040354412648"
+}
 ```
 Delete a club meeting for the specified club and year.
 
