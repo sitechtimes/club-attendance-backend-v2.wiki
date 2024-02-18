@@ -284,7 +284,16 @@ Removes the user that matches the uuid from the club of the specified year
 ### Dev
 These routes are to help maintain the google drive using postman and to manually create some necessary components
 
-- ### Create user Sheet
+- #### Create user Sheet
+This Route requires admin authority, uuid must be a user that has admin privileges. 
+```
+POST /createUserSheet
+```
+Request body is not needed, this will create a user sheet within the google drive.
 
-## [Scripts](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts)
-The Scripts can be found [here](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts). This script is used to create the club folders and all the sheets and folders that are needed to run the project.
+- #### Create Club Template
+This Route requires admin authority, uuid must be a user that has admin privileges.
+```
+POST /createClubTemplate
+```
+To properly create the intended sheets ensure that within the .env file the CLUB_DATA_SPREADSHEET_ID is set to the club data sheet that you intend to create.
