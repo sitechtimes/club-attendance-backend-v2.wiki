@@ -46,19 +46,19 @@ After the user logs in using Google's oAuth, we receive a verified token and set
 ---
 
 ### Club Data Routes 
-#### getClubData
+- #### getClubData
 ```markdown
 GET /getClubData/:clubName/:year
 ```
 Replace the params (:clubName and :year) with the club name and the year. Retrieves the club data of the specified club in the clubName param and the year of that club. The route will search through the metadata sheet of the specified year and return data of the club.
 
-#### getClubMembers
+- #### getClubMembers
 ```markdown
 GET /getClubMembers/:clubName/:year/:uuid
 ```
 Provide clubName, year, uuid in the request link. The response will be an array of objects containing the info of the member.
 
-#### getClubMeta
+- #### getClubMeta
 ```markdown
 GET /getAllClubMeta/:uuid/:year
 ```
