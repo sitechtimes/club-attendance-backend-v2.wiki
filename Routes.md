@@ -9,7 +9,7 @@ More in-depth explanation of HTTP Method can be found [here](https://developer.m
 Below is a sample route, and every other possible route with the HTTP Method, route name, the required request body that needs to be fulfilled if needed, and an explanation of what the route does.
 
 ### Sample Route
-```markdown
+```
 [HTTP Method] "/routeName"
 
 req.body 
@@ -23,14 +23,14 @@ req.body
 ---
 
 ### Auth Routes
-- **OAuth2 Route** 
-```markdown
+- #### OAuth2
+```
 GET /oauth2
 ```
 Redirects the user to Google login, using a link that is generated using the oAuth2client.generateAuthUrl().
 
-- **oAuth2callback**
-```markdown
+- #### oAuth2callback
+```
 GET /oauth2callback
 ```
 After the user logs in using Google's oAuth, we receive a verified token and set the oAuth2 client with that token. We receive the user's data from Google. If the user is a new user, we add them to the main user sheet, then we create a cookie called "user_data" that contains the user information.
@@ -38,8 +38,8 @@ After the user logs in using Google's oAuth, we receive a verified token and set
 ---
 
 ### Club Data Routes 
-- #### getClubData
-```markdown
+- #### Get Club Data
+```
 GET /getClubData/:clubName/:year
 ```
 Replace the params (:clubName and :year) with the club name and the year. Retrieves the club data of the specified club in the clubName param and the year of that club. The route will search through the metadata sheet of the specified year and return data of the club.
@@ -57,8 +57,8 @@ Response (Sample)
 }
 ```
 
-- #### getClubMembers
-```markdown
+- #### Get Club Members
+```
 GET /getClubMembers/:clubName/:year/:uuid
 ```
 Provide clubName, year, uuid in the request link. The response will be an array of objects containing the info of the member.
@@ -79,8 +79,8 @@ Response (Sample)
  ...
 ]
 ```
-- #### getClubMeta
-```markdown
+- #### Get Club Meta
+```
 GET /getAllClubMeta/:uuid/:year
 ```
 Provide uuid and year in the request link. Will provide an array of objects containing the information the meta data of the club.
@@ -109,7 +109,7 @@ Respone (Sample)
 ---
 
 ### Update Attendance
-```markdown
+```
 PATCH /updateAttendance
 ```
 Request Body (Sample)
@@ -125,8 +125,8 @@ Update attendance for the specified club and year.
 ---
 
 ### Add/Delete club Meeting
-- **Add Club Meeting**
-```markdown
+- #### Add Club Meeting
+```
 POST /addClubMeeting
 ```
 Request Body (Sample)
@@ -140,8 +140,8 @@ Request Body (Sample)
 ```
 Add a club meeting for the specified club and year.
 
-- **Delete Club Meeting**
-```markdown
+- #### Delete Club Meeting 
+```
 POST /deleteClubMeeting
 ```
 Request Body (Sample)
