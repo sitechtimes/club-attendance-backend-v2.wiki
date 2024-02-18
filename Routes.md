@@ -8,7 +8,7 @@
     - [Add/Delete Club Meeting](#adddelete-club-Meeting)
     - [Club Image](#club-image)
     - [Admin](#admin-routes)
-    - [Admin+ClubPresident](#adminclubpresident
+    - [Admin + Club President](#admin--club-president)
 - [Scripts](#scripts)
 
 ## [Route](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/routes/index.ts)
@@ -274,7 +274,30 @@ Creates a new QR code for the specifed club and year, removes the old ones and r
 
 this route is iffy don't use, needs to be fixed
 
+---
+
 ### Admin + Club President
+- #### Remove Student from Club
+```
+DELETE /removeStudentFromClub
+```
+Request body
+```
+{
+    "year": "2024-2025", 
+    "clubName": "3D Printing Club",
+    "uuid": "113383945040353412348"
+}
+```
+
+Removes the user that matches the uuid from the club of the specified year 
+
+---
+
+### Dev
+These routes are to help maintain the google drive using postman and to manually create some necessary components
+
+- ### Create user Sheet
 
 ## [Scripts](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts)
 The Scripts can be found [here](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/middleware/scripts/drive.ts). This script is used to create the club folders and all the sheets and folders that are needed to run the project.
