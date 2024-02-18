@@ -1,16 +1,3 @@
-
-# Table Of Contents
-- [Route](#route)
-    - [Sample Route](#sample-route)
-    - [Auth](#Auth-Routes)
-    - [Club Data](#club-data-Routes)
-    - [Update Attendance](#update-attendance)
-    - [Add/Delete Club Meeting](#adddelete-club-Meeting)
-    - [Club Image](#club-image)
-    - [Admin](#admin-routes)
-    - [Admin + Club President](#admin--club-president)
-- [Scripts](#scripts)
-
 ## [Route](https://github.com/sitechtimes/club-attendance-backend-v2/blob/4658f5e781dc1869fc411f90810d8eb3d0733690/src/routes/index.ts)
 Routes are used to allow for the frontend to communicate with the backend. 
 
