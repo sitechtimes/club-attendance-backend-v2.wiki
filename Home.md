@@ -1,9 +1,5 @@
 Welcome to the club-attendance-backend-v2 wiki! This project runs with Express.js and TypeScript.
 
-# Content 
-- [Getting Started](#getting-started)
-- [Dependencies](#dependencies)
-
 # Getting Started 
 Clone the Repository.
 
