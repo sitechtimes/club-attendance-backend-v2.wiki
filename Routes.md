@@ -291,7 +291,8 @@ POST /createUserSheet
 Request body is not needed, this will create a user sheet within the google drive.
 
 - #### Create Club Template
-This Route requires admin authority, uuid must be a user that has admin privileges.
+This Route requires admin authority, uuid must be a user that has admin privileges. 
+This routes requires an image folder to store the images, so make sure that their is an image folder within the project or the club images will not be created.
 ```
 POST /createClubTemplate
 ```
