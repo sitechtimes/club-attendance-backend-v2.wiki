@@ -1,9 +1,12 @@
-neccessary for requests that are going to be form-data, this is mainly for uploading files such as image and csv files
+Multer is a node.js middleware for handling multipart/form-data, which is primarily used for uploading files.
 
-currently setup to accept files that are a maximum of 200kb, this can be increased, but everything is setup to be stored in memory so probably don't make it too big
+The Multer setup can be found in ./src/multer
 
-to configure a upload location use 'dest' or 'storage' 
+Currently Multer is configured to accept files that are a maximum of 200kb, this can be increased however it is currently setup to be stored in memory so the file size should be limited.
+
+Multer can also be configured to store files from multipart/form-data locally by configuring a 'dest' or 'storage'. Multer's documentation can be found [here](https://github.com/expressjs/multer)
+
+From the documentation a 'dest' can be setup as shown below
 ```
 const upload = multer({ dest: 'uploads/' })
 ```
-for dest the folder 'uploads/' must be present in the project, idk how storage works so look at the docs [here](https://github.com/expressjs/multer)
