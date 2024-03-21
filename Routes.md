@@ -293,20 +293,16 @@ Removes the user that matches the uuid from the club of the specified year
 
 ---
 
-### Dev
-These routes are to help maintain the google drive using postman and to manually create some necessary components
+### Dev Test Route
+Routes that are meant to test parts of middleware
+- #### Create Sheet from CSV
+```
+POST /createSheetFromCSV
+```
 
-- #### Create user Sheet
-This Route requires admin authority, uuid must be a user that has admin privileges. 
+Form Data
 ```
-POST /createUserSheet
+csv: "CSV FILE"
 ```
-Request body is not needed, this will create a user sheet within the google drive.
 
-- #### Create Club Template
-This Route requires admin authority, uuid must be a user that has admin privileges. 
-This routes requires an image folder to store the images, so make sure that their is an image folder within the project or the club images will not be created.
-```
-POST /createClubTemplate
-```
-To properly create the intended sheets ensure that within the .env file the CLUB_DATA_SPREADSHEET_ID is set to the club data sheet that you intend to create.
+Test whether the uploadCSV function works and is able to properly upload the csv to the club attendance folder
