@@ -5,6 +5,8 @@ All routes for this project can be found [here](https://github.com/sitechtimes/c
 
 For the routes to work properly request from the frontend must match the HTTP Method and must provide the request body if need, most image routes however will require a form-data to send image files. If the HTTP Method or the form-data does not match with what is shown below then the routes may not function properly.
 
+All routes can be test with postman, the collection of the routes can be found [here](https://winter-spaceship-274448.postman.co/workspace/New-Team-Workspace~1d009cf9-c279-4ba2-90d3-f88d58cea73c/collection/24294681-b79bc23d-d56e-4328-a813-35e0e7b27aa7?action=share&creator=24294681)
+
 Below is a sample route, and other usable route with their HTTP method, route name, and the request body, with a short description of what each route is supposed to do. Some routes will have a response with data that can be used on the frontend.
  
 ### Sample Route
