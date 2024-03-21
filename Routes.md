@@ -185,6 +185,19 @@ Disclaimer: for formdata.append("image", fileInput.files[0], "postman-cloud:///1
 ---
 
 ### Admin Routes
+- #### Create Club Templates
+```
+POST /createClubTemplate
+```
+
+Form Data
+```
+uuid: "ADMIN UUID"
+csv: "CSV FILE"
+```
+
+Allows Admins to create the club templates by uploading a csv. This route will default to the process.env.CLUB_DATA_SPREADSHEET_ID if no csv is provided this can allow for devs to create the club templates by providing the Id of the sheet with the club data. club data sheet must be within the club attendance folder
+
 - #### Approve Image
 ``` 
 PATCH /approveImage
